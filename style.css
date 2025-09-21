@@ -117,7 +117,7 @@ textarea { min-height: 120px; }
 .small { font-size: 13px; color: var(--muted-text); }
 
 /* Responsive */
-@media (max-width:1000px) {
+@media (max-width:600px) {
   .hero { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: repeat(1,1fr);}
